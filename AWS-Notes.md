@@ -1,0 +1,1 @@
+1.  aws ec2 describe-images --region ap-south-1 --owners amazon --filters "Name=name,Values=amzn2-ami-hvm-*-gp2"
